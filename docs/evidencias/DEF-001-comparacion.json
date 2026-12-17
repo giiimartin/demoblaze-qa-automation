@@ -1,0 +1,47 @@
+{
+  "caso": "API-002",
+  "defecto": "DEF-001",
+  "fecha": "2026-12-16",
+  "resultado": "FAIL",
+  "origen": "Adjunto JSON de la ejecución Playwright",
+  "comparacion": {
+    "cursorSolicitado": "1",
+    "cursorInicial": "9",
+    "cursorNext": "15",
+    "cursorRecibido": "10",
+    "idsEsperados": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "idsRecibidos": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "productosFaltantes": [
+    {
+      "id": 1,
+      "titulo": "Samsung galaxy s6"
+    }
+  ],
+  "productosInesperados": [
+    {
+      "id": 10,
+      "titulo": "Apple monitor 24"
+    }
+  ]
+}
