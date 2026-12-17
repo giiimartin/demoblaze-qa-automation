@@ -10,7 +10,7 @@ Se utilizan respuestas reales del backend, sin mocks, para contrastar los datos 
 
 ## Tecnologías y diseño
 
-- Playwright Test 1.66.0 (versión fijada en el lockfile), TypeScript y Chromium.
+- Playwright Test 1.66.0, TypeScript y Chromium.
 - Page Object Model (POM): separación entre locators, acciones, datos y escenarios.
 - Aserciones funcionales y de contratos observados; sincronización con solicitudes HTTP reales mediante `waitForResponse`, registrando la espera antes de la acción.
 - Identificadores de producto y de renglón para verificar la trazabilidad de las incorporaciones al carrito.
